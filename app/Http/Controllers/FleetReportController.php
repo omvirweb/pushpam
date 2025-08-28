@@ -198,7 +198,7 @@ class FleetReportController extends Controller
         } elseif ($fileKey === 'Fleet Wise Diesel Parts Oil Tyre Details' || $fileKey === 'Fleet Wise Outward Cost') {
             $staticHeaders = [
                 'Location',
-                'Door No.',
+                'Door No',
                 // 'Monthly KMS',
                 // 'Monthly Hour',
                 // 'Cost per KMS',
